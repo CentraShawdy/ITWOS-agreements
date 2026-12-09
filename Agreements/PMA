@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITWOS — PMA Agreement</title>
+  <style>
+  @import url('https://fonts.bunny.net/css?family=inter:300,400,500,600,700&display=swap');
+  :root {
+    --bg:#fafafa; --bg2:#f3f3f7; --border:rgba(0,0,0,0.08);
+    --fg:#111118; --fg2:#55556a; --fg3:#8888a0;
+    --accent:#f5c200;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--fg);
+       font-size:15px;line-height:1.75;
+       padding-left:max(16px,env(safe-area-inset-left,0px));
+       padding-right:max(16px,env(safe-area-inset-right,0px))}
+  /* NAV */
+  .site-nav{background:#fff;border-bottom:1px solid var(--border);
+    padding:0 max(24px,env(safe-area-inset-left,0px));
+    display:flex;align-items:center;justify-content:space-between;
+    height:56px;position:sticky;top:0;z-index:100}
+  .nav-logo{font-weight:700;font-size:1rem;letter-spacing:.04em;color:var(--fg);text-decoration:none}
+  .nav-logo span{color:#f5c200}
+  .nav-links{display:flex;gap:20px}
+  .nav-links a{font-size:.72rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;
+    color:var(--fg2);text-decoration:none;transition:color .18s}
+  .nav-links a:hover{color:var(--fg)}
+  /* HERO */
+  .doc-hero{background:#111118;color:#fff;
+    padding:56px max(40px,env(safe-area-inset-left,0px));text-align:center}
+  .doc-tag{display:inline-block;background:#f5c200;color:#111118;
+    font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    padding:4px 12px;border-radius:4px;margin-bottom:20px}
+  .doc-hero h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;line-height:1.2;margin-bottom:12px}
+  .doc-hero p{color:rgba(255,255,255,.6);font-size:.88rem}
+  /* CONTENT */
+  .doc-wrap{max-width:760px;margin:0 auto;
+    padding:56px max(24px,env(safe-area-inset-left,0px)) 80px}
+  .article-header{background:var(--bg2);border-left:3px solid #f5c200;
+    padding:14px 20px;margin:48px 0 24px;border-radius:0 6px 6px 0}
+  .article-header h2{font-size:1rem;font-weight:700;letter-spacing:.04em;
+    text-transform:uppercase;color:var(--fg)}
+  .section-header{font-size:.88rem;font-weight:600;color:var(--fg);margin:28px 0 8px}
+  .doc-body{color:var(--fg2);font-size:.93rem;margin-bottom:10px}
+  .doc-bullet{color:var(--fg2);font-size:.93rem;padding-left:20px;position:relative;margin-bottom:6px}
+  .doc-bullet::before{content:"–";position:absolute;left:0;color:#f5c200;font-weight:700}
+  /* FOOTER */
+  .legal-footer{border-top:1px solid var(--border);background:var(--bg2);
+    padding:32px max(24px,env(safe-area-inset-left,0px));text-align:center}
+  .footer-links{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:16px}
+  .legal-footer a{font-size:.72rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;
+    color:var(--fg3);text-decoration:none;transition:color .18s}
+  .legal-footer a:hover{color:var(--fg)}
+  .legal-footer p{font-size:.75rem;color:var(--fg3)}
+  @media(max-width:600px){.doc-hero{padding:40px 20px}.nav-links{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a class="nav-logo" href="/"><span>IT</span>WOS</a>
+  <div class="nav-links">
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/pma.html">PMA</a>
+    <a href="/dpa.html">DPA</a>
+  </div>
+</nav>
+
+<div class="doc-hero">
+  <div class="doc-tag">Legal</div>
+  <h1>ITWOS PMA Agreement</h1>
+  <p>itwos.org &nbsp;·&nbsp; customersupport@itwos.org</p>
+</div>
+
+<div class="doc-wrap">
+<p class="doc-body">ITWOS PRIVATE MEMBERSHIP ASSOCIATION AGREEMENT</p><p class="doc-body">This Private Membership Association Agreement (this &quot;Agreement&quot;) governs the rights, responsibilities, and relationship between the ITWOS Private Membership Association (the &quot;Association&quot;) and each person who voluntarily joins as a member (the &quot;Member&quot;). By submitting a form at any covered URL, the Member voluntarily joins the Association and agrees to be bound by this Agreement, the ITWOS Terms of Service, and the ITWOS Data Processing Agreement, all of which together constitute the full governing framework of the Association.</p><p class="doc-body">This Agreement is entered into within the private domain of association. The parties invoke their constitutionally protected rights of private assembly and contract. The Association&#x27;s services are delivered privately to its members and are not subject to public commercial regulation except as the Association&#x27;s own governing documents expressly require.</p><div class="article-header"><h2>ARTICLE I  —  IDENTITY AND FORMATION</h2></div><p class="section-header">§1.1  Association Name</p><p class="doc-body">The name of this association is ITWOS Private Membership Association (the &quot;Association&quot;), operating primarily at itwos.org and its associated subdomains.</p><p class="section-header">§1.2  Nature of the Association</p><p class="doc-body">The Association is a private membership association constituted in the private domain. It is not a publicly registered corporation, LLC, non-profit, or other commercial entity. Its operations are governed exclusively by its own private governing documents.</p><p class="section-header">§1.3  TCG Trust Corpus Disclosure</p><p class="doc-body">ITWOS operates within the broader ITWOC ecosystem and is an operational auxiliary affiliated with the Unified Spiritual Progression Organization (USPO) and held within the TCG Trust corpus. Members acknowledge that:</p><p class="doc-bullet">The Association and its intellectual property form part of the TCG Trust corpus;</p><p class="doc-body">The TCG Trust is a Wyoming private trust whose assets include affiliated organizations, operational auxiliaries, intellectual property, and ecosystem assets;</p><p class="doc-bullet">This affiliation does not alter the terms of this Agreement or the services delivered to members;</p><p class="doc-body">The TCG Trust structure is disclosed for transparency purposes only and creates no additional obligations or liabilities for members.</p><p class="section-header">§1.4  Contact Information</p><p class="doc-body">All correspondence, questions, disputes, and requests regarding this Agreement shall be directed to: customersupport@itwos.org</p><div class="article-header"><h2>ARTICLE II  —  PURPOSE AND SCOPE</h2></div><p class="section-header">§2.1  Purpose</p><p class="doc-body">The purpose of this Association is to provide members with access to private operational systems consulting and AI integration services. Through the Association, members receive:</p><p class="doc-bullet">Done-for-you operational systems buildout;</p><p class="doc-bullet">AI integration and automation setup;</p><p class="doc-bullet">Process documentation and SOP creation;</p><p class="doc-bullet">Content systems and weekly calendar delivery;</p><p class="doc-bullet">Discovery, intake, and onboarding support;</p><p class="doc-bullet">Digital products, resources, and deliverables via itwos.org;</p><p class="doc-body">AI-powered tools or chat products offered to members.</p><p class="doc-body">All services are delivered privately within the Association framework.</p><p class="section-header">§2.2  Private Operation</p><p class="doc-body">All services rendered through the Association are delivered within the private domain. The Association is not a retail business, public marketplace, or publicly regulated service provider. Members access services by virtue of their voluntary membership and covenant, not by public commercial transaction.</p><p class="section-header">§2.3  AI-Assisted Service Delivery</p><p class="doc-body">The Association uses AI tools as part of its service execution model, including process documentation, content generation, operational buildout, and automation setup. By joining as a member, the Member acknowledges and consents to AI-assisted processing of their submitted information as part of service delivery. No member data is used to train external AI models. See the ITWOS Data Processing Agreement for full details.</p><div class="article-header"><h2>ARTICLE III  —  MEMBERSHIP</h2></div><p class="section-header">§3.1  Voluntary Membership</p><p class="doc-body">Membership in the Association is entirely voluntary. No person is compelled to join. A person becomes a member by voluntarily submitting a form at a covered URL and agreeing to this Agreement, the Terms of Service, and the Data Processing Agreement at the point of submission.</p><p class="section-header">§3.2  Covered URLs</p><p class="doc-bullet">Membership may be initiated through form submission at the following covered URLs:</p><p class="doc-bullet">build-my-system.itwos.org</p><p class="doc-bullet">build-my-system.itwos.org/discovery</p><p class="doc-body">Additional covered URLs may be added by the Association upon notice to members.</p><p class="section-header">§3.3  Consent at Intake</p><p class="doc-body">The consent checkbox and language required at form submission constitutes the Member&#x27;s binding acceptance of this Agreement, the Terms of Service, and the Data Processing Agreement simultaneously. The Association shall maintain records of member intake and consent.</p><p class="section-header">§3.4  Member Information</p><p class="doc-body">By joining the Association, the Member represents and warrants that the information submitted at intake is accurate and complete to the best of their knowledge, and that they are of legal age to enter into binding agreements.</p><p class="section-header">§3.5  Member Conduct</p><p class="doc-body">Members shall use the Association&#x27;s resources, services, and deliverables in a lawful manner consistent with this Agreement. Members shall not misuse, reverse-engineer, resell, or redistribute ITWOS materials, tools, frameworks, or proprietary content without written authorization.</p><p class="section-header">§3.6  Termination of Membership</p><p class="doc-body">A member may withdraw from the Association at any time by written notice to customersupport@itwos.org. The Association may terminate membership for cause, including but not limited to:</p><p class="doc-bullet">Material breach of this Agreement, the Terms of Service, or the Data Processing Agreement;</p><p class="doc-bullet">Misuse of ITWOS intellectual property or proprietary materials;</p><p class="doc-bullet">Conduct harmful to other members, the Association, or the TCG Trust ecosystem;</p><p class="doc-body">Failure to meet payment obligations for services rendered.</p><p class="doc-body">Termination does not relieve the member of obligations accrued prior to the effective date of termination.</p><div class="article-header"><h2>ARTICLE IV  —  INTELLECTUAL PROPERTY</h2></div><p class="section-header">§4.1  Association Ownership</p><p class="doc-body">All intellectual property created, developed, or delivered by the Association and its authorized representatives is and shall remain proprietary to ITWOS and held within the TCG Trust corpus through Feudal Guardians, LLC as trustee. No transfer of ITWOS intellectual property to any member or third party is authorized without the written approval of the TCG Trust&#x27;s authorized representative. This includes without limitation:</p><p class="doc-bullet">Operational frameworks, systems, and methodologies;</p><p class="doc-bullet">Templates, SOPs, process documentation, and content calendars;</p><p class="doc-bullet">AI-generated outputs created on behalf of the member during service delivery;</p><p class="doc-bullet">Software tools, automation scripts, and digital products offered through itwos.org;</p><p class="doc-body">Branding, design assets, copy, and content associated with the ITWOS name and ecosystem.</p><p class="section-header">§4.2  Member License</p><p class="doc-body">Upon completion of paid services, the Member receives a limited, non-exclusive, non-transferable license to use the deliverables created specifically for the Member&#x27;s own business operations. This license does not transfer ownership and does not permit resale, redistribution, sublicensing, or use in competing services without the Association&#x27;s prior written consent.</p><p class="section-header">§4.3  Member Data and Content</p><p class="doc-body">The Member retains ownership of all business information, data, processes, and content submitted to the Association. By submitting such information, the Member grants the Association a limited license to use it for the sole purpose of delivering the requested services. This license terminates upon conclusion of the engagement.</p><div class="article-header"><h2>ARTICLE V  —  LIMITATION OF LIABILITY AND NO GUARANTEES</h2></div><p class="section-header">§5.1  No Guarantee of Results</p><p class="doc-body">The Association does not guarantee any specific business outcome, revenue result, operational improvement, or performance metric. All services are delivered to support the member&#x27;s business operations; actual results depend on member implementation, market conditions, and factors outside the Association&#x27;s control.</p><p class="section-header">§5.2  Limitation of Liability</p><p class="doc-body">To the fullest extent permitted by lawful authority, the Association&#x27;s total liability to any member arising out of or relating to this Agreement, the services, or any deliverable shall not exceed the total amount paid by that member for the specific services at issue in the twelve (12) months preceding the claim. The Association shall not be liable for indirect, incidental, consequential, special, or punitive damages of any kind.</p><p class="section-header">§5.3  Member&#x27;s Own Risk</p><p class="doc-body">Members engage the Association&#x27;s services at their own business risk. The Association is a support and execution partner, not a co-owner, co-operator, guarantor, or fiduciary of the member&#x27;s business.</p><p class="section-header">§5.4  AI Tool Disclaimer</p><p class="doc-body">AI-assisted outputs delivered to members are tools, not professional advice. ITWOS AI deliverables do not constitute legal, financial, medical, psychological, or other licensed professional advice. Members should consult qualified professionals for decisions in those domains.</p><div class="article-header"><h2>ARTICLE VI  —  DISPUTE RESOLUTION</h2></div><p class="section-header">§6.1  Internal Resolution First</p><p class="doc-body">Any dispute, claim, or controversy arising out of or relating to this Agreement, the services, or any deliverable shall first be submitted to the Association&#x27;s internal resolution process by written notice to customersupport@itwos.org. The parties shall make a good-faith effort to resolve the dispute within thirty (30) calendar days of submission.</p><p class="section-header">§6.2  No Judicial Proceedings</p><p class="doc-body">No judicial proceeding shall be initiated by either party without first completing the internal resolution process described in §6.1. This requirement is a condition precedent to any judicial action.</p><p class="section-header">§6.3  Governing Authority</p><p class="doc-body">This Agreement and all disputes arising hereunder shall be governed by the Association&#x27;s own private governing documents, with recourse to the lawful and equitable principles of the State of Texas to the extent not addressed by those documents.</p><p class="section-header">§6.4  No Class Actions</p><p class="doc-body">Each member agrees that any claim arising out of this Agreement shall be brought individually and not as part of a class action, collective action, or representative proceeding.</p><div class="article-header"><h2>ARTICLE VII  —  GENERAL PROVISIONS</h2></div><p class="section-header">§7.1  Entire Agreement</p><p class="doc-body">This Agreement, together with the ITWOS Terms of Service and the ITWOS Data Processing Agreement, constitutes the entire governing framework between the Association and each member. This Agreement takes precedence over the Terms of Service in any conflict.</p><p class="section-header">§7.2  Amendments</p><p class="doc-body">The Association reserves the right to amend this Agreement upon reasonable notice to members. Continued participation in the Association following such notice constitutes acceptance of the amended terms.</p><p class="section-header">§7.3  Severability</p><p class="doc-body">If any provision of this Agreement is found to be unenforceable, the remaining provisions shall continue in full force and effect.</p><p class="section-header">§7.4  No Waiver</p><p class="doc-body">Failure of the Association to enforce any provision of this Agreement shall not constitute a waiver of that provision or of any other provision.</p><p class="section-header">§7.5  Cross-Document References</p><p class="doc-body">This Agreement cross-references and incorporates by reference the ITWOS Terms of Service and the ITWOS Data Processing Agreement. In the event of conflict: (a) this Agreement governs; (b) the Terms of Service governs matters not addressed by this Agreement; (c) the Data Processing Agreement governs all matters relating to data collection, processing, and retention.</p><p class="doc-bullet">MEMBER ACKNOWLEDGMENT</p><p class="doc-body">By submitting a form at a covered URL and checking the consent box, the Member acknowledges that they have read, understood, and agree to be bound by this Agreement, the ITWOS Terms of Service, and the ITWOS Data Processing Agreement. This electronic acknowledgment constitutes a binding agreement.</p><p class="doc-body">ITWOS Private Membership Association Agreement  ·  itwos.org  ·  customersupport@itwos.org  ·  Texas — Lawful and Equitable</p>
+</div>
+
+<footer class="legal-footer">
+  <div class="footer-links">
+    <a href="/pma.html">PMA Agreement</a>
+    <a href="/terms.html">Terms of Service</a>
+    <a href="/privacy.html">Privacy Policy</a>
+    <a href="/dpa.html">Data Processing Agreement</a>
+  </div>
+  <p>&copy; ITWOS. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
