@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ITWOS — Terms of Service</title>
+  <style>
+  @import url('https://fonts.bunny.net/css?family=inter:300,400,500,600,700&display=swap');
+  :root {
+    --bg:#fafafa; --bg2:#f3f3f7; --border:rgba(0,0,0,0.08);
+    --fg:#111118; --fg2:#55556a; --fg3:#8888a0;
+    --accent:#f5c200;
+  }
+  *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--fg);
+       font-size:15px;line-height:1.75;
+       padding-left:max(16px,env(safe-area-inset-left,0px));
+       padding-right:max(16px,env(safe-area-inset-right,0px))}
+  /* NAV */
+  .site-nav{background:#fff;border-bottom:1px solid var(--border);
+    padding:0 max(24px,env(safe-area-inset-left,0px));
+    display:flex;align-items:center;justify-content:space-between;
+    height:56px;position:sticky;top:0;z-index:100}
+  .nav-logo{font-weight:700;font-size:1rem;letter-spacing:.04em;color:var(--fg);text-decoration:none}
+  .nav-logo span{color:#f5c200}
+  .nav-links{display:flex;gap:20px}
+  .nav-links a{font-size:.72rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;
+    color:var(--fg2);text-decoration:none;transition:color .18s}
+  .nav-links a:hover{color:var(--fg)}
+  /* HERO */
+  .doc-hero{background:#111118;color:#fff;
+    padding:56px max(40px,env(safe-area-inset-left,0px));text-align:center}
+  .doc-tag{display:inline-block;background:#f5c200;color:#111118;
+    font-size:.68rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+    padding:4px 12px;border-radius:4px;margin-bottom:20px}
+  .doc-hero h1{font-size:clamp(1.6rem,4vw,2.4rem);font-weight:700;line-height:1.2;margin-bottom:12px}
+  .doc-hero p{color:rgba(255,255,255,.6);font-size:.88rem}
+  /* CONTENT */
+  .doc-wrap{max-width:760px;margin:0 auto;
+    padding:56px max(24px,env(safe-area-inset-left,0px)) 80px}
+  .article-header{background:var(--bg2);border-left:3px solid #f5c200;
+    padding:14px 20px;margin:48px 0 24px;border-radius:0 6px 6px 0}
+  .article-header h2{font-size:1rem;font-weight:700;letter-spacing:.04em;
+    text-transform:uppercase;color:var(--fg)}
+  .section-header{font-size:.88rem;font-weight:600;color:var(--fg);margin:28px 0 8px}
+  .doc-body{color:var(--fg2);font-size:.93rem;margin-bottom:10px}
+  .doc-bullet{color:var(--fg2);font-size:.93rem;padding-left:20px;position:relative;margin-bottom:6px}
+  .doc-bullet::before{content:"–";position:absolute;left:0;color:#f5c200;font-weight:700}
+  /* FOOTER */
+  .legal-footer{border-top:1px solid var(--border);background:var(--bg2);
+    padding:32px max(24px,env(safe-area-inset-left,0px));text-align:center}
+  .footer-links{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin-bottom:16px}
+  .legal-footer a{font-size:.72rem;font-weight:500;letter-spacing:.07em;text-transform:uppercase;
+    color:var(--fg3);text-decoration:none;transition:color .18s}
+  .legal-footer a:hover{color:var(--fg)}
+  .legal-footer p{font-size:.75rem;color:var(--fg3)}
+  @media(max-width:600px){.doc-hero{padding:40px 20px}.nav-links{display:none}}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a class="nav-logo" href="/"><span>IT</span>WOS</a>
+  <div class="nav-links">
+    <a href="/privacy.html">Privacy</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/pma.html">PMA</a>
+    <a href="/dpa.html">DPA</a>
+  </div>
+</nav>
+
+<div class="doc-hero">
+  <div class="doc-tag">Legal</div>
+  <h1>ITWOS Terms of Service</h1>
+  <p>itwos.org &nbsp;·&nbsp; customersupport@itwos.org</p>
+</div>
+
+<div class="doc-wrap">
+<p class="doc-body">ITWOS — TERMS OF SERVICE</p><p class="doc-body">These Terms of Service (&quot;Terms&quot;) govern your access to and use of the ITWOS website and services at itwos.org and its covered subdomains. By submitting a form at any covered URL, you accept these Terms in full. If you do not agree, do not submit a form and do not access ITWOS services.</p><p class="doc-body">These Terms operate within and are subordinate to the ITWOS Private Membership Association Agreement (&quot;PMA Agreement&quot;). In any conflict, the PMA Agreement governs. For data-related matters, the ITWOS Data Processing Agreement (&quot;DPA&quot;) controls.</p><div class="article-header"><h2>ARTICLE I  —  ACCEPTANCE AND EFFECTIVE DATE</h2></div><p class="section-header">§1.1  Acceptance by Form Submission</p><p class="doc-body">Acceptance of these Terms occurs exclusively through affirmative form submission at a covered URL. Passive browsing of itwos.org or its subdomains does not constitute acceptance. By checking the consent box and submitting a form, you agree to these Terms, the PMA Agreement, and the DPA simultaneously.</p><p class="section-header">§1.2  Covered URLs</p><p class="doc-bullet">These Terms apply to your use of:</p><p class="doc-bullet">itwos.org and all pages thereunder;</p><p class="doc-bullet">build-my-system.itwos.org;</p><p class="doc-bullet">build-my-system.itwos.org/discovery;</p><p class="doc-body">Any additional ITWOS subdomain or affiliated page designated by ITWOS.</p><p class="section-header">§1.3  Eligibility</p><p class="doc-body">You must be at least 18 years of age and capable of entering into a binding agreement to access ITWOS services. By accepting these Terms, you represent and warrant that you meet these requirements.</p><div class="article-header"><h2>ARTICLE II  —  SERVICES</h2></div><p class="section-header">§2.1  Description of Services</p><p class="doc-body">ITWOS offers the following services to its members through the covered URLs:</p><p class="doc-bullet">Done-for-you (DFY) operational systems buildout;</p><p class="doc-bullet">AI integration and automation setup;</p><p class="doc-bullet">Process documentation and SOP creation;</p><p class="doc-bullet">Content systems and weekly calendar delivery;</p><p class="doc-bullet">Discovery, intake, and onboarding processes;</p><p class="doc-bullet">Digital products, resources, and deliverables;</p><p class="doc-body">AI-powered tools and chat products offered to members.</p><p class="doc-body">All services are delivered within the ITWOS Private Membership Association framework.</p><p class="section-header">§2.2  Service Delivery</p><p class="doc-body">Services are delivered digitally. Timelines, deliverables, and scope for each engagement are confirmed at intake or in a separate scope agreement. ITWOS reserves the right to modify service offerings at any time.</p><p class="section-header">§2.3  AI-Assisted Delivery</p><p class="doc-body">ITWOS uses artificial intelligence tools as an integrated part of its service execution model. AI tools may be used in process documentation, content generation, operational buildout, and automation. By accepting these Terms, you consent to AI-assisted processing of your submitted information as part of service delivery. See the DPA for full data processing details.</p><div class="article-header"><h2>ARTICLE III  —  INTELLECTUAL PROPERTY</h2></div><p class="section-header">§3.1  ITWOS Ownership</p><p class="doc-body">All intellectual property created, used, or delivered by ITWOS is and remains the exclusive property of ITWOS and the TCG Trust corpus. This includes without limitation:</p><p class="doc-bullet">All frameworks, methodologies, systems, and proprietary approaches;</p><p class="doc-bullet">All templates, SOPs, process documents, scripts, and content calendars;</p><p class="doc-bullet">AI-generated outputs produced in the course of service delivery;</p><p class="doc-bullet">All branding, copy, design, and digital assets associated with the ITWOS name;</p><p class="doc-body">All software, automation tools, and digital products offered through itwos.org.</p><p class="section-header">§3.2  TCG Trust Corpus — IP Disclosure</p><p class="doc-body">The intellectual property of ITWOS forms part of the TCG Trust corpus. The TCG Trust, through Feudal Guardians, LLC as trustee, holds and protects all ITWOS intellectual assets. No transfer of ITWOS intellectual property to any user or third party is authorized without the written approval of the TCG Trust&#x27;s authorized representative.</p><p class="section-header">§3.3  Member License</p><p class="doc-body">Upon completion of a paid engagement, you receive a limited, non-exclusive, non-transferable license to use the deliverables created specifically for your business. This license does not permit resale, redistribution, sublicensing, modification for resale, or use in services that compete with ITWOS.</p><p class="section-header">§3.4  No Reverse Engineering</p><p class="doc-body">You may not reverse-engineer, decompile, disassemble, or extract ITWOS frameworks, automation tools, or software products. You may not use ITWOS deliverables to replicate or compete with ITWOS services.</p><p class="section-header">§3.5  Feedback</p><p class="doc-body">Any feedback, suggestions, or ideas you provide to ITWOS regarding services, tools, or the site become the property of ITWOS and may be used without restriction or compensation to you.</p><div class="article-header"><h2>ARTICLE IV  —  USER OBLIGATIONS AND ACCEPTABLE USE</h2></div><p class="section-header">§4.1  Accurate Information</p><p class="doc-body">You agree to provide accurate, current, and complete information at intake and throughout your engagement with ITWOS. Providing false information may result in termination of membership and engagement.</p><p class="section-header">§4.2  Acceptable Use</p><p class="doc-bullet">You agree not to use ITWOS services, tools, or the website to:</p><p class="doc-bullet">Violate any applicable law or regulation;</p><p class="doc-bullet">Infringe any intellectual property or proprietary right of ITWOS or any third party;</p><p class="doc-bullet">Transmit any harmful, harassing, defamatory, or unlawful content;</p><p class="doc-bullet">Attempt to gain unauthorized access to ITWOS systems or other member data;</p><p class="doc-bullet">Use ITWOS deliverables to train, fine-tune, or build competing AI models;</p><p class="doc-body">Engage in any activity that disrupts or interferes with ITWOS operations.</p><p class="section-header">§4.3  No Professional Advice</p><p class="doc-body">ITWOS delivers operational consulting, documentation, and AI integration services. ITWOS does not provide legal, financial, medical, tax, or psychological advice. No ITWOS deliverable constitutes professional advice in those domains. Consult licensed professionals for such needs.</p><div class="article-header"><h2>ARTICLE V  —  AI TOOL DISCLOSURE</h2></div><p class="section-header">§5.1  AI Use in Service Delivery</p><p class="doc-body">ITWOS uses AI language models, automation tools, and AI-assisted workflows as an integral part of its service delivery. When you engage ITWOS services, your submitted business information and intake responses may be processed by AI tools to generate documentation, content, and operational systems on your behalf.</p><p class="section-header">§5.2  No Model Training</p><p class="doc-body">Your data is not used to train, fine-tune, or improve any external AI model. AI tools are used solely for execution of your specific engagement.</p><p class="section-header">§5.3  AI Output Disclaimer</p><p class="doc-body">AI-generated outputs are tools to support your business operations. ITWOS does not warrant that AI-generated content is free of errors, omissions, or inaccuracies. You are responsible for reviewing, verifying, and implementing any AI-generated deliverable before relying on it in your business.</p><p class="section-header">§5.4  Third-Party AI Processors</p><p class="doc-body">ITWOS may use third-party AI language model providers as part of service execution. These providers are disclosed in the ITWOS Data Processing Agreement.</p><div class="article-header"><h2>ARTICLE VI  —  PAYMENTS AND REFUNDS</h2></div><p class="section-header">§6.1  Fees</p><p class="doc-body">Service fees are as quoted at the time of engagement. Payment terms are confirmed in writing at intake or in a scope agreement. All fees are in U.S. dollars.</p><p class="section-header">§6.2  Refund Policy</p><p class="doc-body">Due to the DFY nature of ITWOS services and the AI-assisted delivery model, all fees paid for completed or initiated services are non-refundable unless otherwise expressly agreed in writing. Members are encouraged to review scope agreements carefully before committing.</p><p class="section-header">§6.3  Late or Failed Payment</p><p class="doc-body">Failure to remit payment for services rendered may result in suspension or termination of membership and delivery, and may subject the member to collection proceedings.</p><div class="article-header"><h2>ARTICLE VII  —  LIMITATION OF LIABILITY</h2></div><p class="section-header">§7.1  No Guarantee of Results</p><p class="doc-body">ITWOS does not guarantee any specific business outcome, revenue result, or operational improvement. All services are tools and support; actual results depend on member implementation and market factors outside ITWOS&#x27;s control.</p><p class="section-header">§7.2  Limitation</p><p class="doc-body">To the fullest extent permitted by applicable law, ITWOS&#x27;s total liability to any member shall not exceed the total fees paid by that member in the twelve (12) months preceding the claim. ITWOS shall not be liable for indirect, incidental, consequential, or punitive damages.</p><p class="section-header">§7.3  Indemnification</p><p class="doc-body">You agree to indemnify, defend, and hold harmless ITWOS, its affiliates, the TCG Trust, and their authorized representatives from any claim, liability, cost, or expense arising out of your use of ITWOS services, your violation of these Terms, or your infringement of any third-party right.</p><div class="article-header"><h2>ARTICLE VIII  —  MODIFICATIONS AND CONTACT</h2></div><p class="section-header">§8.1  Right to Modify</p><p class="doc-body">ITWOS reserves the right to modify these Terms at any time. Updated Terms will be posted at itwos.org. Continued participation in the Association following posting of updated Terms constitutes acceptance. ITWOS will make reasonable efforts to notify active members of material changes.</p><p class="section-header">§8.2  Termination</p><p class="doc-body">ITWOS may suspend or terminate your access to services and membership for violation of these Terms, the PMA Agreement, or the DPA, with or without prior notice at ITWOS&#x27;s discretion.</p><p class="section-header">§8.3  Governing Law</p><p class="doc-body">These Terms shall be governed by the lawful and equitable principles of the State of Texas. The PMA Agreement governs in any conflict with these Terms.</p><p class="section-header">§8.4  Contact</p><p class="doc-body">For questions, disputes, or notices under these Terms: customersupport@itwos.org.</p><p class="doc-body">ITWOS Terms of Service  ·  itwos.org  ·  customersupport@itwos.org  ·  Texas — Lawful and Equitable</p>
+</div>
+
+<footer class="legal-footer">
+  <div class="footer-links">
+    <a href="/pma.html">PMA Agreement</a>
+    <a href="/terms.html">Terms of Service</a>
+    <a href="/privacy.html">Privacy Policy</a>
+    <a href="/dpa.html">Data Processing Agreement</a>
+  </div>
+  <p>&copy; ITWOS. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
